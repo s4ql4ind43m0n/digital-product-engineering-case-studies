@@ -1,8 +1,8 @@
 # Edifier Pakistan: storefront modernisation
 
-**Client:** Edifier Pakistan (official Edifier channel in Pakistan), through NexumFocus
-**Role:** Shopify developer and UX engineer · audit, design, theme engineering, QA, campaign creative
-**Platform:** Shopify (Horizon 4 theme), Liquid, HTML, CSS, JavaScript, Shopify CLI
+**Client:** Edifier Pakistan (official Edifier channel in Pakistan), through NexumFocus\
+**Role:** Shopify developer and UX engineer · audit, design, theme engineering, QA, campaign creative\
+**Platform:** Shopify (Horizon 4 theme), Liquid, HTML, CSS, JavaScript, Shopify CLI\
 **Period:** Sept 2026 to present · **Status:** Active development. The redesigned theme went live on 27 Nov 2026; further work is in progress.
 
 > Figures here describe the work, not commercial outcomes. No traffic, conversion or sales numbers are claimed.
